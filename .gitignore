@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+apps/*.app/
+apps/*.ipa
+logs/
